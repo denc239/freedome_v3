@@ -1,0 +1,9 @@
+{
+  "name": "freedome_v3",
+  "rewrites": [
+    { "src": "/*.", "dest": "/index.js" }
+  ],
+  "build": [
+    { "target": "Vecel", "command": "nmp run build"}
+  ]
+}
